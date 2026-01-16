@@ -1,0 +1,36 @@
+.caresal {
+  width: 100%;
+}
+
+/* Default (mobile first) */
+.caresal .mySwiper {
+  width: 100%;
+  height: 250px;
+}
+
+.caresal .slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #444;
+}
+
+.caresal .slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Tablet */
+@media (min-width: 768px) {
+  .caresal .mySwiper {
+    height: 400px;
+  }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+  .caresal .mySwiper {
+    height: 610px;
+  }
+}

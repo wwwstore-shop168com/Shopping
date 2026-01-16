@@ -1,0 +1,4 @@
+.scal:hover{
+    transition: .5s ease-in-out;
+    transform: scale(1.2);
+}
